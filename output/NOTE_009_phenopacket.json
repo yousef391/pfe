@@ -1,0 +1,296 @@
+{
+  "id": "phenopacket-NOTE_009-954c3a66",
+  "subject": {
+    "id": "NOTE_009"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0002829",
+        "label": "Arthralgia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'joint pain' (score=0.998) | Match: exact_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000988",
+        "label": "Skin rash"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'skin rash' (score=0.998) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002094",
+        "label": "Dyspnea"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'breathing difficulty' (score=0.857) | Match: exact_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100749",
+        "label": "Chest pain"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'chest pain' (score=0.997) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001962",
+        "label": "Palpitations"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'palpitations' (score=0.995) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000505",
+        "label": "Visual impairment"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'visual problems' (score=0.997) | Match: sapbert_similarity (conf=0.9096)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000098",
+        "label": "Tall stature"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'tall' (score=0.579) | Match: sapbert_similarity (conf=0.7016)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001166",
+        "label": "Arachnodactyly"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'arachnodactyly' (score=0.991) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000915",
+        "label": "Pectus excavatum of inferior sternum"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'mild pectus excavatum' (score=0.998) | Match: sapbert_similarity (conf=0.8174)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001132",
+        "label": "Lens subluxation"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'lens subluxation' (score=0.998) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001519",
+        "label": "Disproportionate tall stature"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'marfan syndrome' (score=0.997) | Match: sapbert_similarity (conf=0.7394)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002616",
+        "label": "Aortic root aneurysm"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'aortic root dilation' (score=0.998) | Match: sapbert_similarity (conf=0.9531)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012771",
+        "label": "Increased arm span"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'arm span' (score=0.847) | Match: sapbert_similarity (conf=0.7599)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010529",
+        "label": "Echolalia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_009",
+            "description": "NER: 'echo' (score=0.908) | Match: sapbert_similarity (conf=0.8097)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:49.560126",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 31,
+    "matched": 15,
+    "unmatched": 16,
+    "match_rate": 48.4
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "phenopacket-NOTE_005-131508dc",
+  "subject": {
+    "id": "NOTE_005"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0012834",
+        "label": "Right"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'r sided' (score=0.773) | Match: sapbert_similarity (conf=0.8701)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100022",
+        "label": "Abnormality of movement"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'movement' (score=0.805) | Match: sapbert_similarity (conf=0.7789)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002018",
+        "label": "Nausea"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'nausea' (score=0.997) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002013",
+        "label": "Vomiting"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'vomiting' (score=0.959) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100518",
+        "label": "Dysuria"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'dysuria' (score=0.998) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000790",
+        "label": "Hematuria"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'hematuria' (score=0.998) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100796",
+        "label": "Orchitis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'testicular pain' (score=0.998) | Match: sapbert_similarity (conf=0.771)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012886",
+        "label": "Hemorrhagic ovarian cyst"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'ruptured ovarian cyst' (score=0.996) | Match: sapbert_similarity (conf=0.745)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000969",
+        "label": "Edema"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'free fluid in' (score=0.757) | Match: sapbert_similarity (conf=0.771)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012889",
+        "label": "Cervical endometriosis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'chronic endometriosis' (score=0.999) | Match: sapbert_similarity (conf=0.8653)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0007021",
+        "label": "Pain insensitivity"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'pain control' (score=0.967) | Match: sapbert_similarity (conf=0.7581)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001974",
+        "label": "Increased total leukocyte count"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'wbc' (score=0.99) | Match: sapbert_similarity (conf=0.7508)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011903",
+        "label": "HbH hemoglobin"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_005",
+            "description": "NER: 'hgb' (score=0.995) | Match: sapbert_similarity (conf=0.769)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:38.733631",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 24,
+    "matched": 13,
+    "unmatched": 11,
+    "match_rate": 54.2
+  }
+}

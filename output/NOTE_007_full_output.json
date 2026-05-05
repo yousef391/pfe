@@ -1,0 +1,377 @@
+{
+  "note_id": "NOTE_007",
+  "step1": {
+    "clean_text": "Patient: [PATIENT] [DATE] MRN: [ID] Sex: M\nDate: [DATE] Dr. Catherine Park, Pediatric Cardiology\n\nCC: follow-up VSD repair\n\nHPI: [AGE] M s/p VSD repair in [DATE] at Children's National.\n     Procedure performed by Dr. Richardson via median sternotomy,\n     primary patch closure. Post-op course uncomplicated per records.\n\n     Mom reports intermittent palpitations x 2 months, especially during\n     activity. No syncope, no chest pain, no exercise intolerance. Active,\n     playing soccer.\n\n     ***NOTE: patient born [DATE] - surgery date [DATE] predates birth***\n\nVitals: HR 92, BP 95/62, SpO2 99% RA\nEcho today: normal biventricular function, LVEF 62%, no residual VSD,\n            no valvular regurgitation\n\nEKG: NSR, rate 90, no arrhythmia, normal QTc\n\nA/P:\n  1. S/p VSD repair - echo satisfactory, no residual defect\n  2. Palpitations - likely benign given normal EKG/echo.\n     Order 48hr Holter monitor for reassurance\n  3. Clear for sports participation\n  4. f/u 1 yr or sooner if palpitations worsen",
+    "phi_map": {
+      "PATIENT": "LucasDubois\nDOB:",
+      "DATE": [
+        "08/30/2021",
+        "04/06/2026\nProvider:",
+        "March",
+        "2018",
+        "08/30/2021",
+        "2018"
+      ],
+      "ID": "9917845",
+      "AGE": "5yo"
+    },
+    "entities": {
+      "treatment": [
+        {
+          "text": "vsd repair",
+          "score": 0.894
+        },
+        {
+          "text": "procedure",
+          "score": 0.973
+        },
+        {
+          "text": "median sternotomy",
+          "score": 0.997
+        },
+        {
+          "text": "primary patch closure",
+          "score": 0.996
+        },
+        {
+          "text": "surgery",
+          "score": 0.633
+        }
+      ],
+      "problem": [
+        {
+          "text": "intermittent palpitations",
+          "score": 0.998
+        },
+        {
+          "text": "syncope",
+          "score": 0.999
+        },
+        {
+          "text": "chest pain",
+          "score": 0.998
+        },
+        {
+          "text": "exercise intolerance",
+          "score": 0.997
+        },
+        {
+          "text": "residual vsd",
+          "score": 0.997
+        },
+        {
+          "text": "valvular regurgitation",
+          "score": 0.996
+        },
+        {
+          "text": "arrhythmia",
+          "score": 0.991
+        },
+        {
+          "text": "residual defect",
+          "score": 0.999
+        },
+        {
+          "text": "palpitations",
+          "score": 0.995
+        }
+      ],
+      "test": [
+        {
+          "text": "vitals",
+          "score": 0.796
+        },
+        {
+          "text": "hr",
+          "score": 0.994
+        },
+        {
+          "text": "bp",
+          "score": 0.997
+        },
+        {
+          "text": "spo2",
+          "score": 0.997
+        },
+        {
+          "text": "echo",
+          "score": 0.94
+        },
+        {
+          "text": "lvef",
+          "score": 0.992
+        },
+        {
+          "text": "ekg",
+          "score": 0.852
+        },
+        {
+          "text": "nsr",
+          "score": 0.522
+        },
+        {
+          "text": "rate",
+          "score": 0.992
+        },
+        {
+          "text": "holter monitor",
+          "score": 0.791
+        }
+      ]
+    }
+  },
+  "step2": {
+    "treatment": [
+      {
+        "text": "vsd repair",
+        "ner_score": 0.894,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "vsd repair",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "procedure",
+        "ner_score": 0.973,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "procedure",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "median sternotomy",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "median sternotomy",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "primary patch closure",
+        "ner_score": 0.996,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "primary patch closure",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "surgery",
+        "ner_score": 0.633,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "surgery",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "problem": [
+      {
+        "text": "intermittent palpitations",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0001962",
+        "hpo_name": "Palpitations",
+        "expanded_text": "intermittent palpitations",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7838,
+        "matched": true
+      },
+      {
+        "text": "syncope",
+        "ner_score": 0.999,
+        "hpo_id": "HP:0001279",
+        "hpo_name": "Syncope",
+        "expanded_text": "syncope",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "chest pain",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0100749",
+        "hpo_name": "Chest pain",
+        "expanded_text": "chest pain",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "exercise intolerance",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0003546",
+        "hpo_name": "Exercise intolerance",
+        "expanded_text": "exercise intolerance",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "residual vsd",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0011682",
+        "hpo_name": "Perimembranous ventricular septal defect",
+        "expanded_text": "residual vsd",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7387,
+        "matched": true
+      },
+      {
+        "text": "valvular regurgitation",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0010444",
+        "hpo_name": "Pulmonic regurgitation",
+        "expanded_text": "valvular regurgitation",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7501,
+        "matched": true
+      },
+      {
+        "text": "arrhythmia",
+        "ner_score": 0.991,
+        "hpo_id": "HP:0011675",
+        "hpo_name": "Arrhythmia",
+        "expanded_text": "arrhythmia",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "residual defect",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "residual defect",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "palpitations",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0001962",
+        "hpo_name": "Palpitations",
+        "expanded_text": "palpitations",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      }
+    ],
+    "test": [
+      {
+        "text": "vitals",
+        "ner_score": 0.796,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "vitals",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hr",
+        "ner_score": 0.994,
+        "hpo_id": "HP:0001649",
+        "hpo_name": "Tachycardia",
+        "expanded_text": "heart rate",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7373,
+        "matched": true
+      },
+      {
+        "text": "bp",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "blood pressure",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "spo2",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "oxygen saturation",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "echo",
+        "ner_score": 0.94,
+        "hpo_id": "HP:0010529",
+        "hpo_name": "Echolalia",
+        "expanded_text": "echo",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8097,
+        "matched": true
+      },
+      {
+        "text": "lvef",
+        "ner_score": 0.992,
+        "hpo_id": "HP:0012664",
+        "hpo_name": "Reduced left ventricular ejection fraction",
+        "expanded_text": "lvef",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.746,
+        "matched": true
+      },
+      {
+        "text": "ekg",
+        "ner_score": 0.852,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ekg",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "nsr",
+        "ner_score": 0.522,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "normal sinus rhythm",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "rate",
+        "ner_score": 0.992,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "rate",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "holter monitor",
+        "ner_score": 0.791,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "holter monitor",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 24,
+      "matched": 11,
+      "unmatched": 13,
+      "match_rate": 45.8
+    }
+  }
+}

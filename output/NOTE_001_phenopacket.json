@@ -1,0 +1,258 @@
+{
+  "id": "phenopacket-NOTE_001-454b1c5a",
+  "subject": {
+    "id": "NOTE_001"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0002829",
+        "label": "Arthralgia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'joint pain' (score=0.998) | Match: exact_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0009926",
+        "label": "Epiphora"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'skin tears' (score=0.996) | Match: sapbert_similarity (conf=0.7547)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0003834",
+        "label": "Shoulder dislocation"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'bilateral shoulder dislocations' (score=0.998) | Match: sapbert_similarity (conf=0.7716)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010499",
+        "label": "Patellar subluxation"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'knee subluxation' (score=0.812) | Match: sapbert_similarity (conf=0.8546)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000978",
+        "label": "Bruising susceptibility"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'bruises' (score=0.977) | Match: sapbert_similarity (conf=0.8042)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012532",
+        "label": "Chronic pain"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'chronic pain syndrome' (score=0.998) | Match: sapbert_similarity (conf=0.9237)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001382",
+        "label": "Joint hypermobility"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'joint hypermobility' (score=0.997) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010485",
+        "label": "Hyperextensibility at elbow"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'skin hyperextensible at forearms' (score=0.985) | Match: sapbert_similarity (conf=0.7906)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010500",
+        "label": "Hyperextensibility of the knee"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'knees hyperextend' (score=0.794) | Match: sapbert_similarity (conf=0.8847)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002761",
+        "label": "Generalized joint hypermobility"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'hypermobility type' (score=0.953) | Match: sapbert_similarity (conf=0.8081)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002020",
+        "label": "Gastroesophageal reflux"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'gerd meds' (score=0.787) | Match: sapbert_similarity (conf=0.7071)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001132",
+        "label": "Lens subluxation"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_001",
+            "description": "NER: 'lens subluxation screening' (score=0.925) | Match: sapbert_similarity (conf=0.7114)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:25.431430",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 37,
+    "matched": 16,
+    "unmatched": 21,
+    "match_rate": 43.2
+  }
+}

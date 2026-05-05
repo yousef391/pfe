@@ -1,0 +1,220 @@
+{
+  "id": "phenopacket-NOTE_007-41de4780",
+  "subject": {
+    "id": "NOTE_007"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0001962",
+        "label": "Palpitations"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'intermittent palpitations' (score=0.998) | Match: sapbert_similarity (conf=0.7838)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001279",
+        "label": "Syncope"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'syncope' (score=0.999) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100749",
+        "label": "Chest pain"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'chest pain' (score=0.998) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0003546",
+        "label": "Exercise intolerance"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'exercise intolerance' (score=0.997) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011682",
+        "label": "Perimembranous ventricular septal defect"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'residual vsd' (score=0.997) | Match: sapbert_similarity (conf=0.7387)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010444",
+        "label": "Pulmonic regurgitation"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'valvular regurgitation' (score=0.996) | Match: sapbert_similarity (conf=0.7501)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011675",
+        "label": "Arrhythmia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'arrhythmia' (score=0.991) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001649",
+        "label": "Tachycardia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'hr' (score=0.994) | Match: sapbert_similarity (conf=0.7373)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010529",
+        "label": "Echolalia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'echo' (score=0.94) | Match: sapbert_similarity (conf=0.8097)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012664",
+        "label": "Reduced left ventricular ejection fraction"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_007",
+            "description": "NER: 'lvef' (score=0.992) | Match: sapbert_similarity (conf=0.746)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:43.123694",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 24,
+    "matched": 11,
+    "unmatched": 13,
+    "match_rate": 45.8
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "note_id": "NOTE_001",
+  "step1": {
+    "clean_text": "Patient: [PATIENT] [DATE] MRN: [ID] Sex: F\n\nDate: [DATE] Dr. Rebecca Thornton, Genetics\n\nCC: joint pain, skin tears easily\n\nHPI: [AGE] F referred by Dr. Kaplan (rheumatology) for eval of chronic joint\n     problems. Pt reports hx of bilateral shoulder dislocations x4 since age [AGE] R knee subluxation x2, chronic low back pain. Skin is \"paper thin\" per pt,\n     bruises easily with minimal trauma. Mother has similar sx - never diagnosed.\n     Beighton score 8/9 today.\n\nPMH: bilateral shoulder instability, chronic pain syndrome, GERD\nMeds: naproxen 500mg BID, omeprazole 20mg daily\nAllergies: NKDA\nFHx: mother w/ joint hypermobility, easy bruising. MGM w/ \"loose joints\"\n\nPE: skin hyperextensible at forearms (~4cm). Molluscoid pseudotumors at elbows.\n    Joint hypermobility: thumbs to forearms bilat, knees hyperextend >10deg,\n    elbows hyperextend >10deg, palms flat on floor. Multiple ecchymoses on shins.\n\nA/P: clinical picture c/w Ehlers-Danlos Syndrome, hypermobility type (hEDS).\n     1. Send COL5A1, COL5A2 genetic panel - Quest\n     2. PT referral for joint stabilization program\n     3. Continue naproxen, add duloxetine 30mg for chronic pain\n     4. Avoid contact sports, wt lifting\n     5. Refer ophtho for lens subluxation screening\n     6. f/u 6 wks w/ genetic results",
+    "phi_map": {
+      "PATIENT": "SarahMitchell\nDOB:",
+      "DATE": [
+        "05/14/2001",
+        "04/07/2026\nAttending:"
+      ],
+      "ID": "7834291",
+      "AGE": [
+        "25yo",
+        "16,"
+      ]
+    },
+    "entities": {
+      "problem": [
+        {
+          "text": "joint pain",
+          "score": 0.998
+        },
+        {
+          "text": "skin tears",
+          "score": 0.996
+        },
+        {
+          "text": "chronic joint problems",
+          "score": 0.998
+        },
+        {
+          "text": "bilateral shoulder dislocations",
+          "score": 0.998
+        },
+        {
+          "text": "knee subluxation",
+          "score": 0.812
+        },
+        {
+          "text": "chronic low back pain",
+          "score": 0.998
+        },
+        {
+          "text": "paper thin",
+          "score": 0.971
+        },
+        {
+          "text": "bruises",
+          "score": 0.977
+        },
+        {
+          "text": "minimal trauma",
+          "score": 0.983
+        },
+        {
+          "text": "sx",
+          "score": 0.584
+        },
+        {
+          "text": "bilateral shoulder instability",
+          "score": 0.998
+        },
+        {
+          "text": "chronic pain syndrome",
+          "score": 0.998
+        },
+        {
+          "text": "nkda",
+          "score": 0.956
+        },
+        {
+          "text": "joint hypermobility",
+          "score": 0.997
+        },
+        {
+          "text": "easy bruising",
+          "score": 0.984
+        },
+        {
+          "text": "loose joints",
+          "score": 0.922
+        },
+        {
+          "text": "skin hyperextensible at forearms",
+          "score": 0.985
+        },
+        {
+          "text": "molluscoid pseudotumors at elbows",
+          "score": 0.813
+        },
+        {
+          "text": "knees hyperextend",
+          "score": 0.794
+        },
+        {
+          "text": "elbows hyperextend",
+          "score": 0.771
+        },
+        {
+          "text": "multiple ecchymoses on shins",
+          "score": 0.993
+        },
+        {
+          "text": "ehlers - danlos syndrome",
+          "score": 0.994
+        },
+        {
+          "text": "hypermobility type",
+          "score": 0.953
+        },
+        {
+          "text": "col5a2",
+          "score": 0.284
+        },
+        {
+          "text": "chronic pain",
+          "score": 0.998
+        }
+      ],
+      "test": [
+        {
+          "text": "eval",
+          "score": 0.799
+        },
+        {
+          "text": "beighton",
+          "score": 0.81
+        },
+        {
+          "text": "col5a1",
+          "score": 0.355
+        },
+        {
+          "text": "panel",
+          "score": 0.733
+        },
+        {
+          "text": "lens subluxation screening",
+          "score": 0.925
+        }
+      ],
+      "treatment": [
+        {
+          "text": "gerd meds",
+          "score": 0.787
+        },
+        {
+          "text": "naproxen",
+          "score": 0.998
+        },
+        {
+          "text": "omeprazole",
+          "score": 0.999
+        },
+        {
+          "text": "joint stabilization program",
+          "score": 0.989
+        },
+        {
+          "text": "duloxetine",
+          "score": 0.999
+        },
+        {
+          "text": "sports",
+          "score": 0.468
+        },
+        {
+          "text": "wt lifting",
+          "score": 0.543
+        }
+      ]
+    }
+  },
+  "step2": {
+    "problem": [
+      {
+        "text": "joint pain",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0002829",
+        "hpo_name": "Arthralgia",
+        "expanded_text": "joint pain",
+        "match_type": "exact_synonym",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "skin tears",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0009926",
+        "hpo_name": "Epiphora",
+        "expanded_text": "skin tears",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7547,
+        "matched": true
+      },
+      {
+        "text": "chronic joint problems",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "chronic joint problems",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bilateral shoulder dislocations",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0003834",
+        "hpo_name": "Shoulder dislocation",
+        "expanded_text": "bilateral shoulder dislocations",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7716,
+        "matched": true
+      },
+      {
+        "text": "knee subluxation",
+        "ner_score": 0.812,
+        "hpo_id": "HP:0010499",
+        "hpo_name": "Patellar subluxation",
+        "expanded_text": "knee subluxation",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8546,
+        "matched": true
+      },
+      {
+        "text": "chronic low back pain",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "chronic low back pain",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "paper thin",
+        "ner_score": 0.971,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "paper thin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bruises",
+        "ner_score": 0.977,
+        "hpo_id": "HP:0000978",
+        "hpo_name": "Bruising susceptibility",
+        "expanded_text": "bruises",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8042,
+        "matched": true
+      },
+      {
+        "text": "minimal trauma",
+        "ner_score": 0.983,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "minimal trauma",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "sx",
+        "ner_score": 0.584,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "symptoms",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bilateral shoulder instability",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "bilateral shoulder instability",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "chronic pain syndrome",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0012532",
+        "hpo_name": "Chronic pain",
+        "expanded_text": "chronic pain syndrome",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9237,
+        "matched": true
+      },
+      {
+        "text": "nkda",
+        "ner_score": 0.956,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "no known drug allergies",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "joint hypermobility",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0001382",
+        "hpo_name": "Joint hypermobility",
+        "expanded_text": "joint hypermobility",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "easy bruising",
+        "ner_score": 0.984,
+        "hpo_id": "HP:0000978",
+        "hpo_name": "Bruising susceptibility",
+        "expanded_text": "easy bruising",
+        "match_type": "exact_synonym",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "loose joints",
+        "ner_score": 0.922,
+        "hpo_id": "HP:0001382",
+        "hpo_name": "Joint hypermobility",
+        "expanded_text": "loose joints",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7582,
+        "matched": true
+      },
+      {
+        "text": "skin hyperextensible at forearms",
+        "ner_score": 0.985,
+        "hpo_id": "HP:0010485",
+        "hpo_name": "Hyperextensibility at elbow",
+        "expanded_text": "skin hyperextensible at forearms",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7906,
+        "matched": true
+      },
+      {
+        "text": "molluscoid pseudotumors at elbows",
+        "ner_score": 0.813,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "molluscoid pseudotumors at elbows",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "knees hyperextend",
+        "ner_score": 0.794,
+        "hpo_id": "HP:0010500",
+        "hpo_name": "Hyperextensibility of the knee",
+        "expanded_text": "knees hyperextend",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8847,
+        "matched": true
+      },
+      {
+        "text": "elbows hyperextend",
+        "ner_score": 0.771,
+        "hpo_id": "HP:0010485",
+        "hpo_name": "Hyperextensibility at elbow",
+        "expanded_text": "elbows hyperextend",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8968,
+        "matched": true
+      },
+      {
+        "text": "multiple ecchymoses on shins",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "multiple ecchymoses on shins",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ehlers - danlos syndrome",
+        "ner_score": 0.994,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ehlers - danlos syndrome",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hypermobility type",
+        "ner_score": 0.953,
+        "hpo_id": "HP:0002761",
+        "hpo_name": "Generalized joint hypermobility",
+        "expanded_text": "hypermobility type",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8081,
+        "matched": true
+      },
+      {
+        "text": "col5a2",
+        "ner_score": 0.284,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "col5a2",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "chronic pain",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0012532",
+        "hpo_name": "Chronic pain",
+        "expanded_text": "chronic pain",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      }
+    ],
+    "test": [
+      {
+        "text": "eval",
+        "ner_score": 0.799,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "eval",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "beighton",
+        "ner_score": 0.81,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "beighton",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "col5a1",
+        "ner_score": 0.355,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "col5a1",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "panel",
+        "ner_score": 0.733,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "panel",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "lens subluxation screening",
+        "ner_score": 0.925,
+        "hpo_id": "HP:0001132",
+        "hpo_name": "Lens subluxation",
+        "expanded_text": "lens subluxation screening",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7114,
+        "matched": true
+      }
+    ],
+    "treatment": [
+      {
+        "text": "gerd meds",
+        "ner_score": 0.787,
+        "hpo_id": "HP:0002020",
+        "hpo_name": "Gastroesophageal reflux",
+        "expanded_text": "gerd meds",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7071,
+        "matched": true
+      },
+      {
+        "text": "naproxen",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "naproxen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "omeprazole",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "omeprazole",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "joint stabilization program",
+        "ner_score": 0.989,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "joint stabilization program",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "duloxetine",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "duloxetine",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "sports",
+        "ner_score": 0.468,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "sports",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "wt lifting",
+        "ner_score": 0.543,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "wt lifting",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 37,
+      "matched": 16,
+      "unmatched": 21,
+      "match_rate": 43.2
+    }
+  }
+}

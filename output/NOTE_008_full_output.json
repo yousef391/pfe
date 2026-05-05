@@ -1,0 +1,668 @@
+{
+  "note_id": "NOTE_008",
+  "step1": {
+    "clean_text": "Pt: [PATIENT] [DATE] MRN: [ID] Sex: F\nDate: [DATE] Dr. Michael Santos, Internal Medicine / Hematology\n\nCC: easy bruising, nosebleeds x 3 wks\n\nHPI: [AGE] F w/ hemophilia A (mild, factor VIII 12%) presents w/ worsening\n     bruising and 2 episodes of spontaneous epistaxis (lasting 20-30 min each).\n     Pt was started on warfarin 5mg daily 2 months ago by cardiology for new\n     AFib (CHA2DS2-VASc = 4). Also taking aspirin 81mg daily for CV prophylaxis\n     per PCP. Pt did not inform cardiologist of hemophilia diagnosis.\n\nPMH: hemophilia A (mild), AFib (new dx 2mo ago), HTN, osteoarthritis,\n     h/o GI bleed [DATE] warfarin 5mg daily, aspirin 81mg daily, metoprolol 50mg BID,\n      lisinopril 20mg daily, acetaminophen 650mg PRN\nAllergies: sulfa drugs - hives\n\nLabs:\n  CBC: WBC 7.2, Hgb 10.8 (baseline 12.4), Plt 42,000 (L)\n  Coags: PT 28.4, INR 3.8 (supratherapeutic), aPTT 52\n  Factor VIII: 11%\n  Fibrinogen: 220\n\nA/P: Hemophilia A + supratherapeutic anticoagulation = HIGH BLEED RISK\n  1. HOLD warfarin immediately. Vitamin K 2.5mg PO x1.\n  2. STOP aspirin - CONTRAINDICATED with hemophilia\n  3. Thrombocytopenia workup: peripheral smear, retic, haptoglobin.\n     R/o HIT (heparin-induced) vs drug-induced (warfarin) vs ITP.\n  4. Once INR normalized: discuss DOAC vs warfarin w/ closer monitoring\n     for AFib. Consult hematology for factor replacement protocol.\n  5. GI consult given Hgb drop + h/o GI bleed\n  6. Admit for observation. Bleeding precautions.",
+    "phi_map": {
+      "PATIENT": "Dorothy Chen-Williams\nDOB:",
+      "DATE": [
+        "09/12/1961",
+        "04/08/2026\nProvider:",
+        "2019\nMeds:"
+      ],
+      "ID": "3318760",
+      "AGE": "65yo"
+    },
+    "entities": {
+      "problem": [
+        {
+          "text": "easy bruising",
+          "score": 0.984
+        },
+        {
+          "text": "nosebleeds",
+          "score": 0.992
+        },
+        {
+          "text": "hemophilia",
+          "score": 0.999
+        },
+        {
+          "text": "worsening bruising",
+          "score": 0.999
+        },
+        {
+          "text": "spontaneous epistaxis",
+          "score": 0.996
+        },
+        {
+          "text": "afib",
+          "score": 0.959
+        },
+        {
+          "text": "htn",
+          "score": 0.993
+        },
+        {
+          "text": "osteoarthritis",
+          "score": 0.998
+        },
+        {
+          "text": "gi bleed",
+          "score": 0.998
+        },
+        {
+          "text": "supratherapeutic",
+          "score": 0.314
+        },
+        {
+          "text": "high bleed risk",
+          "score": 0.947
+        },
+        {
+          "text": "thrombocytopenia",
+          "score": 0.991
+        },
+        {
+          "text": "hit (",
+          "score": 0.834
+        },
+        {
+          "text": "heparin - induced",
+          "score": 0.967
+        },
+        {
+          "text": "drug",
+          "score": 0.876
+        },
+        {
+          "text": "hgb",
+          "score": 0.544
+        }
+      ],
+      "test": [
+        {
+          "text": "factor viii",
+          "score": 0.708
+        },
+        {
+          "text": "cbc",
+          "score": 0.891
+        },
+        {
+          "text": "wbc",
+          "score": 0.992
+        },
+        {
+          "text": "hgb",
+          "score": 0.997
+        },
+        {
+          "text": "plt",
+          "score": 0.994
+        },
+        {
+          "text": "coags",
+          "score": 0.937
+        },
+        {
+          "text": "pt",
+          "score": 0.939
+        },
+        {
+          "text": "inr",
+          "score": 0.997
+        },
+        {
+          "text": "aptt",
+          "score": 0.993
+        },
+        {
+          "text": "fibrinogen",
+          "score": 0.992
+        },
+        {
+          "text": "workup",
+          "score": 0.432
+        },
+        {
+          "text": "peripheral smear",
+          "score": 0.995
+        },
+        {
+          "text": "retic",
+          "score": 0.984
+        },
+        {
+          "text": "haptoglobin",
+          "score": 0.972
+        },
+        {
+          "text": "monitoring",
+          "score": 0.873
+        }
+      ],
+      "treatment": [
+        {
+          "text": "warfarin",
+          "score": 0.998
+        },
+        {
+          "text": "aspirin",
+          "score": 0.999
+        },
+        {
+          "text": "cv prophylaxis",
+          "score": 0.989
+        },
+        {
+          "text": "metoprolol",
+          "score": 0.999
+        },
+        {
+          "text": "lisinopril",
+          "score": 0.999
+        },
+        {
+          "text": "acetaminophen",
+          "score": 0.999
+        },
+        {
+          "text": "sulfa drugs",
+          "score": 0.908
+        },
+        {
+          "text": "anticoagulation",
+          "score": 0.96
+        },
+        {
+          "text": "vitamin k",
+          "score": 0.858
+        },
+        {
+          "text": "itp",
+          "score": 0.518
+        },
+        {
+          "text": "doac",
+          "score": 0.986
+        },
+        {
+          "text": "factor replacement protocol",
+          "score": 0.995
+        },
+        {
+          "text": "drop",
+          "score": 0.713
+        },
+        {
+          "text": "bleeding precautions",
+          "score": 0.982
+        }
+      ]
+    }
+  },
+  "step2": {
+    "problem": [
+      {
+        "text": "easy bruising",
+        "ner_score": 0.984,
+        "hpo_id": "HP:0000978",
+        "hpo_name": "Bruising susceptibility",
+        "expanded_text": "easy bruising",
+        "match_type": "exact_synonym",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "nosebleeds",
+        "ner_score": 0.992,
+        "hpo_id": "HP:0000421",
+        "hpo_name": "Epistaxis",
+        "expanded_text": "nosebleeds",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9095,
+        "matched": true
+      },
+      {
+        "text": "hemophilia",
+        "ner_score": 0.999,
+        "hpo_id": "HP:0100724",
+        "hpo_name": "Hypercoagulability",
+        "expanded_text": "hemophilia",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7341,
+        "matched": true
+      },
+      {
+        "text": "worsening bruising",
+        "ner_score": 0.999,
+        "hpo_id": "HP:0000978",
+        "hpo_name": "Bruising susceptibility",
+        "expanded_text": "worsening bruising",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7255,
+        "matched": true
+      },
+      {
+        "text": "spontaneous epistaxis",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0004406",
+        "hpo_name": "Spontaneous, recurrent epistaxis",
+        "expanded_text": "spontaneous epistaxis",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8475,
+        "matched": true
+      },
+      {
+        "text": "afib",
+        "ner_score": 0.959,
+        "hpo_id": "HP:0005110",
+        "hpo_name": "Atrial fibrillation",
+        "expanded_text": "atrial fibrillation",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "htn",
+        "ner_score": 0.993,
+        "hpo_id": "HP:0000822",
+        "hpo_name": "Hypertension",
+        "expanded_text": "hypertension",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "osteoarthritis",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0002758",
+        "hpo_name": "Osteoarthritis",
+        "expanded_text": "osteoarthritis",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "gi bleed",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0002239",
+        "hpo_name": "Gastrointestinal hemorrhage",
+        "expanded_text": "gi bleed",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9293,
+        "matched": true
+      },
+      {
+        "text": "supratherapeutic",
+        "ner_score": 0.314,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "supratherapeutic",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "high bleed risk",
+        "ner_score": 0.947,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "high bleed risk",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "thrombocytopenia",
+        "ner_score": 0.991,
+        "hpo_id": "HP:0001873",
+        "hpo_name": "Thrombocytopenia",
+        "expanded_text": "thrombocytopenia",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "hit (",
+        "ner_score": 0.834,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "hit (",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "heparin - induced",
+        "ner_score": 0.967,
+        "hpo_id": "HP:0011874",
+        "hpo_name": "Heparin-induced thrombocytopenia",
+        "expanded_text": "heparin - induced",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8008,
+        "matched": true
+      },
+      {
+        "text": "drug",
+        "ner_score": 0.876,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "drug",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hgb",
+        "ner_score": 0.544,
+        "hpo_id": "HP:0011903",
+        "hpo_name": "HbH hemoglobin",
+        "expanded_text": "hemoglobin",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.769,
+        "matched": true
+      }
+    ],
+    "test": [
+      {
+        "text": "factor viii",
+        "ner_score": 0.708,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "factor viii",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cbc",
+        "ner_score": 0.891,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "complete blood count",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "wbc",
+        "ner_score": 0.992,
+        "hpo_id": "HP:0001974",
+        "hpo_name": "Increased total leukocyte count",
+        "expanded_text": "white blood cell count",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7508,
+        "matched": true
+      },
+      {
+        "text": "hgb",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0011903",
+        "hpo_name": "HbH hemoglobin",
+        "expanded_text": "hemoglobin",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.769,
+        "matched": true
+      },
+      {
+        "text": "plt",
+        "ner_score": 0.994,
+        "hpo_id": "HP:0001902",
+        "hpo_name": "Giant platelets",
+        "expanded_text": "platelets",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7969,
+        "matched": true
+      },
+      {
+        "text": "coags",
+        "ner_score": 0.937,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "coags",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "pt",
+        "ner_score": 0.939,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "physical therapy",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "inr",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "international normalized ratio",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "aptt",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "aptt",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "fibrinogen",
+        "ner_score": 0.992,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "fibrinogen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "workup",
+        "ner_score": 0.432,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "workup",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "peripheral smear",
+        "ner_score": 0.995,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "peripheral smear",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "retic",
+        "ner_score": 0.984,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "retic",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "haptoglobin",
+        "ner_score": 0.972,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "haptoglobin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "monitoring",
+        "ner_score": 0.873,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "monitoring",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "treatment": [
+      {
+        "text": "warfarin",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "warfarin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "aspirin",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "aspirin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cv prophylaxis",
+        "ner_score": 0.989,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cv prophylaxis",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "metoprolol",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "metoprolol",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "lisinopril",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "lisinopril",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "acetaminophen",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "acetaminophen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "sulfa drugs",
+        "ner_score": 0.908,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "sulfa drugs",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "anticoagulation",
+        "ner_score": 0.96,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "anticoagulation",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "vitamin k",
+        "ner_score": 0.858,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "vitamin k",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "itp",
+        "ner_score": 0.518,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "itp",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "doac",
+        "ner_score": 0.986,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "doac",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "factor replacement protocol",
+        "ner_score": 0.995,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "factor replacement protocol",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "drop",
+        "ner_score": 0.713,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "drop",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bleeding precautions",
+        "ner_score": 0.982,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "bleeding precautions",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 45,
+      "matched": 15,
+      "unmatched": 30,
+      "match_rate": 33.3
+    }
+  }
+}

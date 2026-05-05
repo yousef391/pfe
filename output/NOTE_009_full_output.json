@@ -1,0 +1,467 @@
+{
+  "note_id": "NOTE_009",
+  "step1": {
+    "clean_text": "Pt: [**Known lastname [PHONE] [**Known firstname 1923**]\nMRN: [**Clip Number (Identifier) [ID] [**2014-4-20**]   Age: [AGE] Sex: M\nAdmission Date: [**2026-4-14**]\nAttending: [**First Name8 (NamePattern2) 201**]\n\nTransfer from [**Hospital1 112**] for genetics evaluation.\n\n=================================================================\nHISTORY OF PRESENT ILLNESS:\n=================================================================\n12yo male transferred for eval of suspected connective tissue dz.\n\nThe patient has NO joint pain and NO skin rash. He DENIES any\nbreathing difficulty, chest pain, or palpitations. No visual\nproblems reported. ROS otherwise negative x14 systems.\n\nHowever, genetic workup at OSH revealed a pathogenic variant in\nFBN1 gene (c.4082G>A, p.Cys1361Tyr) - classified pathogenic.\n\nPE remarkable for: tall stature (>97th %ile for age), arm span\nexceeds height by 8cm, positive wrist sign, positive thumb sign,\narachnodactyly, mild pectus excavatum. NO lens subluxation on\nslit lamp exam. NO murmur.\n\nEcho: aortic root 2.1cm (z-score +1.8) - upper normal range.\n\n=================================================================\nASSESSMENT AND PLAN:\n=================================================================\n1. Marfan Syndrome confirmed genetically (FBN1 pathogenic variant)\n   - Will be followed with serial echo q6mo\n   - Aortic root monitoring protocol initiated\n2. NO aortic root dilation currently - reassuring\n3. Ophthalmology: NO lens subluxation - continue annual exams\n4. Lifestyle: avoid contact sports, isometric exercises, competitive athletics\n5. Beta-blocker NOT started at this time given normal aortic dimensions\n6. Genetic counseling for family - parents to be tested\n7. D/C to home, f/u genetics clinic 6 months",
+    "phi_map": {
+      "PHONE": "4821**],",
+      "ID": "4822**]\nDOB:",
+      "AGE": "12"
+    },
+    "entities": {
+      "test": [
+        {
+          "text": "genetics evaluation",
+          "score": 0.97
+        },
+        {
+          "text": "eval",
+          "score": 0.985
+        },
+        {
+          "text": "genetic workup",
+          "score": 0.994
+        },
+        {
+          "text": "arm span",
+          "score": 0.847
+        },
+        {
+          "text": "slit lamp exam",
+          "score": 0.997
+        },
+        {
+          "text": "echo",
+          "score": 0.908
+        },
+        {
+          "text": "root",
+          "score": 0.609
+        },
+        {
+          "text": "assessment",
+          "score": 0.951
+        },
+        {
+          "text": "plan",
+          "score": 0.7
+        },
+        {
+          "text": "serial echo",
+          "score": 0.965
+        },
+        {
+          "text": "annual exams",
+          "score": 0.955
+        }
+      ],
+      "problem": [
+        {
+          "text": "suspected connective tissue dz",
+          "score": 0.874
+        },
+        {
+          "text": "joint pain",
+          "score": 0.998
+        },
+        {
+          "text": "skin rash",
+          "score": 0.998
+        },
+        {
+          "text": "breathing difficulty",
+          "score": 0.857
+        },
+        {
+          "text": "chest pain",
+          "score": 0.997
+        },
+        {
+          "text": "palpitations",
+          "score": 0.995
+        },
+        {
+          "text": "visual problems",
+          "score": 0.997
+        },
+        {
+          "text": "systems",
+          "score": 0.585
+        },
+        {
+          "text": "a pathogenic variant",
+          "score": 0.634
+        },
+        {
+          "text": "tall",
+          "score": 0.579
+        },
+        {
+          "text": "arachnodactyly",
+          "score": 0.991
+        },
+        {
+          "text": "mild pectus excavatum",
+          "score": 0.998
+        },
+        {
+          "text": "lens subluxation",
+          "score": 0.998
+        },
+        {
+          "text": "murmur",
+          "score": 0.998
+        },
+        {
+          "text": "marfan syndrome",
+          "score": 0.997
+        },
+        {
+          "text": "aortic root dilation",
+          "score": 0.998
+        }
+      ],
+      "treatment": [
+        {
+          "text": "aortic root monitoring protocol",
+          "score": 0.957
+        },
+        {
+          "text": "exercises",
+          "score": 0.554
+        },
+        {
+          "text": "beta - blocker",
+          "score": 0.992
+        },
+        {
+          "text": "genetic counseling",
+          "score": 0.991
+        }
+      ]
+    }
+  },
+  "step2": {
+    "test": [
+      {
+        "text": "genetics evaluation",
+        "ner_score": 0.97,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "genetics evaluation",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "eval",
+        "ner_score": 0.985,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "eval",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "genetic workup",
+        "ner_score": 0.994,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "genetic workup",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "arm span",
+        "ner_score": 0.847,
+        "hpo_id": "HP:0012771",
+        "hpo_name": "Increased arm span",
+        "expanded_text": "arm span",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7599,
+        "matched": true
+      },
+      {
+        "text": "slit lamp exam",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "slit lamp exam",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "echo",
+        "ner_score": 0.908,
+        "hpo_id": "HP:0010529",
+        "hpo_name": "Echolalia",
+        "expanded_text": "echo",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8097,
+        "matched": true
+      },
+      {
+        "text": "root",
+        "ner_score": 0.609,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "root",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "assessment",
+        "ner_score": 0.951,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "assessment",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "plan",
+        "ner_score": 0.7,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "plan",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "serial echo",
+        "ner_score": 0.965,
+        "hpo_id": "HP:0010529",
+        "hpo_name": "Echolalia",
+        "expanded_text": "serial echo",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7178,
+        "matched": true
+      },
+      {
+        "text": "annual exams",
+        "ner_score": 0.955,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "annual exams",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "problem": [
+      {
+        "text": "suspected connective tissue dz",
+        "ner_score": 0.874,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "suspected connective tissue dz",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "joint pain",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0002829",
+        "hpo_name": "Arthralgia",
+        "expanded_text": "joint pain",
+        "match_type": "exact_synonym",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "skin rash",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0000988",
+        "hpo_name": "Skin rash",
+        "expanded_text": "skin rash",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "breathing difficulty",
+        "ner_score": 0.857,
+        "hpo_id": "HP:0002094",
+        "hpo_name": "Dyspnea",
+        "expanded_text": "breathing difficulty",
+        "match_type": "exact_synonym",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "chest pain",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0100749",
+        "hpo_name": "Chest pain",
+        "expanded_text": "chest pain",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "palpitations",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0001962",
+        "hpo_name": "Palpitations",
+        "expanded_text": "palpitations",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "visual problems",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0000505",
+        "hpo_name": "Visual impairment",
+        "expanded_text": "visual problems",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9096,
+        "matched": true
+      },
+      {
+        "text": "systems",
+        "ner_score": 0.585,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "systems",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "a pathogenic variant",
+        "ner_score": 0.634,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "a pathogenic variant",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "tall",
+        "ner_score": 0.579,
+        "hpo_id": "HP:0000098",
+        "hpo_name": "Tall stature",
+        "expanded_text": "tall",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7016,
+        "matched": true
+      },
+      {
+        "text": "arachnodactyly",
+        "ner_score": 0.991,
+        "hpo_id": "HP:0001166",
+        "hpo_name": "Arachnodactyly",
+        "expanded_text": "arachnodactyly",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "mild pectus excavatum",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0000915",
+        "hpo_name": "Pectus excavatum of inferior sternum",
+        "expanded_text": "mild pectus excavatum",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8174,
+        "matched": true
+      },
+      {
+        "text": "lens subluxation",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0001132",
+        "hpo_name": "Lens subluxation",
+        "expanded_text": "lens subluxation",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "murmur",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "murmur",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "marfan syndrome",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0001519",
+        "hpo_name": "Disproportionate tall stature",
+        "expanded_text": "marfan syndrome",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7394,
+        "matched": true
+      },
+      {
+        "text": "aortic root dilation",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0002616",
+        "hpo_name": "Aortic root aneurysm",
+        "expanded_text": "aortic root dilation",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9531,
+        "matched": true
+      }
+    ],
+    "treatment": [
+      {
+        "text": "aortic root monitoring protocol",
+        "ner_score": 0.957,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "aortic root monitoring protocol",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "exercises",
+        "ner_score": 0.554,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "exercises",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "beta - blocker",
+        "ner_score": 0.992,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "beta - blocker",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "genetic counseling",
+        "ner_score": 0.991,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "genetic counseling",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 31,
+      "matched": 15,
+      "unmatched": 16,
+      "match_rate": 48.4
+    }
+  }
+}

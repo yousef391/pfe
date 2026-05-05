@@ -1,0 +1,277 @@
+{
+  "id": "phenopacket-NOTE_008-08b6f112",
+  "subject": {
+    "id": "NOTE_008"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0000978",
+        "label": "Bruising susceptibility"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'easy bruising' (score=0.984) | Match: exact_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000421",
+        "label": "Epistaxis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'nosebleeds' (score=0.992) | Match: sapbert_similarity (conf=0.9095)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100724",
+        "label": "Hypercoagulability"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'hemophilia' (score=0.999) | Match: sapbert_similarity (conf=0.7341)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0004406",
+        "label": "Spontaneous, recurrent epistaxis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'spontaneous epistaxis' (score=0.996) | Match: sapbert_similarity (conf=0.8475)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0005110",
+        "label": "Atrial fibrillation"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'afib' (score=0.959) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000822",
+        "label": "Hypertension"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'htn' (score=0.993) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002758",
+        "label": "Osteoarthritis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'osteoarthritis' (score=0.998) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002239",
+        "label": "Gastrointestinal hemorrhage"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'gi bleed' (score=0.998) | Match: sapbert_similarity (conf=0.9293)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001873",
+        "label": "Thrombocytopenia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'thrombocytopenia' (score=0.991) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011874",
+        "label": "Heparin-induced thrombocytopenia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'heparin - induced' (score=0.967) | Match: sapbert_similarity (conf=0.8008)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011903",
+        "label": "HbH hemoglobin"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'hgb' (score=0.544) | Match: sapbert_similarity (conf=0.769)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001974",
+        "label": "Increased total leukocyte count"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'wbc' (score=0.992) | Match: sapbert_similarity (conf=0.7508)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001902",
+        "label": "Giant platelets"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_008",
+            "description": "NER: 'plt' (score=0.994) | Match: sapbert_similarity (conf=0.7969)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:46.675444",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 45,
+    "matched": 15,
+    "unmatched": 30,
+    "match_rate": 33.3
+  }
+}

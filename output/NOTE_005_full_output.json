@@ -1,0 +1,373 @@
+{
+  "note_id": "NOTE_005",
+  "step1": {
+    "clean_text": "Patient: [PATIENT] [DATE] MRN: [ID] Sex: M\nDate: [DATE] Dr. Angela Martinez, General Medicine\n\nCC: pelvic pain x 5 days\n\nHPI: [AGE] M presents w/ 5 days of progressive lower abd/pelvic pain,\n     R sided, sharp, 7/10, worse w/ movement. Nausea without vomiting.\n     Denies dysuria, hematuria, or testicular pain. No prior abd surgery.\n\nImaging: pelvic US reveals 4.2cm ruptured ovarian cyst w/ free fluid\n         in cul-de-sac. Endometrial stripe 8mm.\n\nLabs: WBC 11.1, Hgb 14.2, beta-HCG negative\n\nA/P:\n  1. Ruptured ovarian cyst - GYN consult for management\n  2. Chronic endometriosis - continue expectant management\n  3. Pain control: ketorolac 30mg IV, then ibuprofen 600mg q6h\n  4. f/u GYN 1 wk",
+    "phi_map": {
+      "PATIENT": "Robert J.Kowalski\nDOB:",
+      "DATE": [
+        "02/20/1971",
+        "04/01/2026\nProvider:"
+      ],
+      "ID": "2240198",
+      "AGE": "55yo"
+    },
+    "entities": {
+      "problem": [
+        {
+          "text": "pelvic pain",
+          "score": 0.998
+        },
+        {
+          "text": "progressive lower abd / pelvic pain",
+          "score": 0.984
+        },
+        {
+          "text": "r sided",
+          "score": 0.773
+        },
+        {
+          "text": "movement",
+          "score": 0.805
+        },
+        {
+          "text": "nausea",
+          "score": 0.997
+        },
+        {
+          "text": "vomiting",
+          "score": 0.959
+        },
+        {
+          "text": "dysuria",
+          "score": 0.998
+        },
+        {
+          "text": "hematuria",
+          "score": 0.998
+        },
+        {
+          "text": "testicular pain",
+          "score": 0.998
+        },
+        {
+          "text": "ruptured ovarian cyst",
+          "score": 0.996
+        },
+        {
+          "text": "free fluid in",
+          "score": 0.757
+        },
+        {
+          "text": "chronic endometriosis",
+          "score": 0.999
+        }
+      ],
+      "treatment": [
+        {
+          "text": "prior abd surgery",
+          "score": 0.99
+        },
+        {
+          "text": "expectant management",
+          "score": 0.987
+        },
+        {
+          "text": "pain control",
+          "score": 0.967
+        },
+        {
+          "text": "ketorolac",
+          "score": 0.999
+        },
+        {
+          "text": "ibuprofen",
+          "score": 0.999
+        }
+      ],
+      "test": [
+        {
+          "text": "pelvic us",
+          "score": 0.805
+        },
+        {
+          "text": "endometrial stripe",
+          "score": 0.951
+        },
+        {
+          "text": "labs",
+          "score": 0.525
+        },
+        {
+          "text": "wbc",
+          "score": 0.99
+        },
+        {
+          "text": "hgb",
+          "score": 0.995
+        },
+        {
+          "text": "beta - hcg",
+          "score": 0.868
+        },
+        {
+          "text": "gyn",
+          "score": 0.933
+        }
+      ]
+    }
+  },
+  "step2": {
+    "problem": [
+      {
+        "text": "pelvic pain",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pelvic pain",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "progressive lower abd / pelvic pain",
+        "ner_score": 0.984,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "progressive lower abd / pelvic pain",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "r sided",
+        "ner_score": 0.773,
+        "hpo_id": "HP:0012834",
+        "hpo_name": "Right",
+        "expanded_text": "r sided",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8701,
+        "matched": true
+      },
+      {
+        "text": "movement",
+        "ner_score": 0.805,
+        "hpo_id": "HP:0100022",
+        "hpo_name": "Abnormality of movement",
+        "expanded_text": "movement",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7789,
+        "matched": true
+      },
+      {
+        "text": "nausea",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0002018",
+        "hpo_name": "Nausea",
+        "expanded_text": "nausea",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "vomiting",
+        "ner_score": 0.959,
+        "hpo_id": "HP:0002013",
+        "hpo_name": "Vomiting",
+        "expanded_text": "vomiting",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "dysuria",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0100518",
+        "hpo_name": "Dysuria",
+        "expanded_text": "dysuria",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "hematuria",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0000790",
+        "hpo_name": "Hematuria",
+        "expanded_text": "hematuria",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "testicular pain",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0100796",
+        "hpo_name": "Orchitis",
+        "expanded_text": "testicular pain",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.771,
+        "matched": true
+      },
+      {
+        "text": "ruptured ovarian cyst",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0012886",
+        "hpo_name": "Hemorrhagic ovarian cyst",
+        "expanded_text": "ruptured ovarian cyst",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.745,
+        "matched": true
+      },
+      {
+        "text": "free fluid in",
+        "ner_score": 0.757,
+        "hpo_id": "HP:0000969",
+        "hpo_name": "Edema",
+        "expanded_text": "free fluid in",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.771,
+        "matched": true
+      },
+      {
+        "text": "chronic endometriosis",
+        "ner_score": 0.999,
+        "hpo_id": "HP:0012889",
+        "hpo_name": "Cervical endometriosis",
+        "expanded_text": "chronic endometriosis",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8653,
+        "matched": true
+      }
+    ],
+    "treatment": [
+      {
+        "text": "prior abd surgery",
+        "ner_score": 0.99,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "prior abd surgery",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "expectant management",
+        "ner_score": 0.987,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "expectant management",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "pain control",
+        "ner_score": 0.967,
+        "hpo_id": "HP:0007021",
+        "hpo_name": "Pain insensitivity",
+        "expanded_text": "pain control",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7581,
+        "matched": true
+      },
+      {
+        "text": "ketorolac",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ketorolac",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ibuprofen",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ibuprofen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "test": [
+      {
+        "text": "pelvic us",
+        "ner_score": 0.805,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pelvic us",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "endometrial stripe",
+        "ner_score": 0.951,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "endometrial stripe",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "labs",
+        "ner_score": 0.525,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "labs",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "wbc",
+        "ner_score": 0.99,
+        "hpo_id": "HP:0001974",
+        "hpo_name": "Increased total leukocyte count",
+        "expanded_text": "white blood cell count",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7508,
+        "matched": true
+      },
+      {
+        "text": "hgb",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0011903",
+        "hpo_name": "HbH hemoglobin",
+        "expanded_text": "hemoglobin",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.769,
+        "matched": true
+      },
+      {
+        "text": "beta - hcg",
+        "ner_score": 0.868,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "beta - hcg",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "gyn",
+        "ner_score": 0.933,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "gyn",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 24,
+      "matched": 13,
+      "unmatched": 11,
+      "match_rate": 54.2
+    }
+  }
+}

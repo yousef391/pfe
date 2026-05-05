@@ -1,0 +1,391 @@
+{
+  "id": "phenopacket-NOTE_003-3811b67a",
+  "subject": {
+    "id": "NOTE_003"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0004305",
+        "label": "Involuntary movements"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'involuntary movements' (score=0.975) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000751",
+        "label": "Personality changes"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'personality changes' (score=0.967) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0007153",
+        "label": "Progressive extrapyramidal movement disorder"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'progressive involuntary movements of hands and face' (score=0.814) | Match: sapbert_similarity (conf=0.7059)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000737",
+        "label": "Irritability"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'increasingly irritable' (score=0.925) | Match: sapbert_similarity (conf=0.7689)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002527",
+        "label": "Falls"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'dropping things' (score=0.812) | Match: sapbert_similarity (conf=0.7185)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000716",
+        "label": "Depression"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'depression worsening' (score=0.976) | Match: sapbert_similarity (conf=0.7143)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000756",
+        "label": "Agoraphobia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'fear' (score=0.956) | Match: sapbert_similarity (conf=0.8111)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002076",
+        "label": "Migraine"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'migraine' (score=0.995) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012393",
+        "label": "Allergy"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'allergies' (score=0.776) | Match: sapbert_similarity (conf=0.9598)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002018",
+        "label": "Nausea"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'nausea' (score=0.946) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012368",
+        "label": "Flat face"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'flat affect' (score=0.677) | Match: sapbert_similarity (conf=0.7184)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000570",
+        "label": "Abnormal saccadic eye movements"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'impaired saccadic eye movements' (score=0.994) | Match: sapbert_similarity (conf=0.9452)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002072",
+        "label": "Chorea"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'involuntary choreiform movements' (score=0.89) | Match: sapbert_similarity (conf=0.9509)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002362",
+        "label": "Shuffling gait"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'impaired tandem walk' (score=0.979) | Match: sapbert_similarity (conf=0.7803)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002169",
+        "label": "Clonus"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'clonus' (score=0.996) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002340",
+        "label": "Caudate atrophy"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'mild caudate atrophy' (score=0.999) | Match: sapbert_similarity (conf=0.8686)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0007326",
+        "label": "Progressive choreoathetosis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'huntington disease' (score=0.997) | Match: sapbert_similarity (conf=0.7367)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0007010",
+        "label": "Poor fine motor coordination"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'fine motor tasks' (score=0.756) | Match: sapbert_similarity (conf=0.7498)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002476",
+        "label": "Primitive reflex"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_003",
+            "description": "NER: 'reflexes' (score=0.981) | Match: sapbert_similarity (conf=0.8763)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:32.772399",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 48,
+    "matched": 22,
+    "unmatched": 26,
+    "match_rate": 45.8
+  }
+}

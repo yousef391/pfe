@@ -1,0 +1,315 @@
+{
+  "id": "phenopacket-NOTE_004-f5cbea5a",
+  "subject": {
+    "id": "NOTE_004"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0012531",
+        "label": "Pain"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'pain' (score=0.931) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000620",
+        "label": "Dacryocystitis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'dactylitis' (score=0.8) | Match: sapbert_similarity (conf=0.7605)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012735",
+        "label": "Cough"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'cough' (score=0.997) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011848",
+        "label": "Abdominal colic"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'abd pain' (score=0.981) | Match: sapbert_similarity (conf=0.7233)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0010452",
+        "label": "Ectopia of the spleen"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: '1 splenic sequestration' (score=0.657) | Match: sapbert_similarity (conf=0.718)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001945",
+        "label": "Fever"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'fever' (score=0.996) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0100806",
+        "label": "Sepsis"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'sepsis' (score=0.996) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011009",
+        "label": "Acute"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'acute symptoms' (score=0.998) | Match: sapbert_similarity (conf=0.876)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002719",
+        "label": "Recurrent infections"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'infection risk' (score=0.988) | Match: sapbert_similarity (conf=0.7136)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001649",
+        "label": "Tachycardia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'hr' (score=0.995) | Match: sapbert_similarity (conf=0.7373)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001974",
+        "label": "Increased total leukocyte count"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'wbc' (score=0.993) | Match: sapbert_similarity (conf=0.7508)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0011903",
+        "label": "HbH hemoglobin"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'hgb' (score=0.998) | Match: sapbert_similarity (conf=0.769)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001902",
+        "label": "Giant platelets"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'plt' (score=0.997) | Match: sapbert_similarity (conf=0.7969)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0003138",
+        "label": "Increased blood urea nitrogen"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'bun' (score=0.979) | Match: sapbert_similarity (conf=0.7817)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0003573",
+        "label": "Increased total bilirubin"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_004",
+            "description": "NER: 'total bili' (score=0.986) | Match: sapbert_similarity (conf=0.7266)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:36.811369",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 56,
+    "matched": 16,
+    "unmatched": 40,
+    "match_rate": 28.6
+  }
+}

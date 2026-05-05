@@ -1,0 +1,769 @@
+{
+  "note_id": "NOTE_002",
+  "step1": {
+    "clean_text": "Pt: [PATIENT] [DATE] MRN: [ID] Sex: M\nVisit Date: [DATE] Dr. Lisa Chang, Pediatric Pulmonology\n\nCC: persistent cough, failure to gain weight\n\nHPI: [AGE] M w/ known CF (dx age [AGE] presents for quarterly f/u. Mom reports\n     increased cough x3 wks, productive of thick yellow-green sputum. Poor\n     appetite, lost 1.2kg since last visit. No hemoptysis. No fever. Currently\n     on pancreatic enzyme replacement (Creon 12k units w/ meals).\n     Last PFT 3 mo ago: FEV1 72% predicted.\n\n     Previous cultures: Pseudomonas aeruginosa (mucoid strain), MRSA neg.\n\nPMH: CF (homozygous F508del), meconium ileus s/p surgical repair (neonatal),\n     pancreatic insufficiency, recurrent pneumonia x5 episodes\nMeds: Creon 12k TID w/ meals, inhaled tobramycin (alternating months),\n      dornase alfa daily, azithromycin 250mg [DATE] multivitamin w/ ADEK\nAllergies: PCN - rash\n\nLabs today:\n  CBC: WBC 14.2, Hgb 11.8, Plt 342\n  CMP: Na 136, K 4.1, Cl 98, BUN 12, Cr 0.4, Gluc 92\n  Sweat Cl: 82 mmol/L (prior)\n  Sputum cx: pending\n\nPFT: FEV1 65% predicted (down from 72%), FVC 78%\n\nA/P:\n  1. FEV1 decline - start CFTR modulator elexacaftor/tezacaftor/ivacaftor\n     (Trikafta) given F508del genotype. Check LFTs in 1 month.\n  2. Increased sputum - add hypertonic saline nebs BID\n  3. Weight loss - increase Creon to 18k w/ meals, nutrition consult\n  4. Continue tobramycin cycle. Await sputum cx.\n  5. Flu + COVID vax update\n  6. f/u 4 wks",
+    "phi_map": {
+      "PATIENT": "Ahmed R.Benali\nDOB:",
+      "DATE": [
+        "03/10/2018",
+        "04/10/2026\nProvider:",
+        "MWF,"
+      ],
+      "ID": "5521908",
+      "AGE": [
+        "8yo",
+        "2)"
+      ]
+    },
+    "entities": {
+      "problem": [
+        {
+          "text": "persistent cough",
+          "score": 0.997
+        },
+        {
+          "text": "failure to gain weight",
+          "score": 0.998
+        },
+        {
+          "text": "known cf",
+          "score": 0.732
+        },
+        {
+          "text": "increased cough",
+          "score": 0.995
+        },
+        {
+          "text": "thick yellow - green sputum",
+          "score": 0.994
+        },
+        {
+          "text": "poor appetite",
+          "score": 0.994
+        },
+        {
+          "text": "hemoptysis",
+          "score": 0.999
+        },
+        {
+          "text": "fever",
+          "score": 0.998
+        },
+        {
+          "text": "pseudomonas aeruginosa ( mucoid strain",
+          "score": 0.953
+        },
+        {
+          "text": "mrsa neg",
+          "score": 0.967
+        },
+        {
+          "text": "cf",
+          "score": 0.97
+        },
+        {
+          "text": "meconium ileus",
+          "score": 0.955
+        },
+        {
+          "text": "pancreatic insufficiency",
+          "score": 0.998
+        },
+        {
+          "text": "recurrent pneumonia",
+          "score": 0.998
+        },
+        {
+          "text": "adek",
+          "score": 0.574
+        },
+        {
+          "text": "rash",
+          "score": 0.617
+        },
+        {
+          "text": "fev1 decline",
+          "score": 0.872
+        },
+        {
+          "text": "increased sputum",
+          "score": 0.994
+        },
+        {
+          "text": "weight loss",
+          "score": 0.997
+        }
+      ],
+      "treatment": [
+        {
+          "text": "pancreatic enzyme replacement",
+          "score": 0.997
+        },
+        {
+          "text": "fev1",
+          "score": 0.442
+        },
+        {
+          "text": "surgical repair",
+          "score": 0.981
+        },
+        {
+          "text": "creon",
+          "score": 0.983
+        },
+        {
+          "text": "inhaled tobramycin",
+          "score": 0.989
+        },
+        {
+          "text": "dornase alfa",
+          "score": 0.997
+        },
+        {
+          "text": "azithromycin",
+          "score": 0.999
+        },
+        {
+          "text": "cftr modulator",
+          "score": 0.971
+        },
+        {
+          "text": "elexacaftor",
+          "score": 0.876
+        },
+        {
+          "text": "tezacaftor",
+          "score": 0.996
+        },
+        {
+          "text": "ivacaftor ( trikafta",
+          "score": 0.977
+        },
+        {
+          "text": "hypertonic saline nebs",
+          "score": 0.993
+        },
+        {
+          "text": "tobramycin cycle",
+          "score": 0.969
+        },
+        {
+          "text": "sputum cx",
+          "score": 0.693
+        },
+        {
+          "text": "flu + covid vax update",
+          "score": 0.866
+        }
+      ],
+      "test": [
+        {
+          "text": "multivitamin",
+          "score": 0.837
+        },
+        {
+          "text": "cbc",
+          "score": 0.932
+        },
+        {
+          "text": "wbc",
+          "score": 0.992
+        },
+        {
+          "text": "hgb",
+          "score": 0.997
+        },
+        {
+          "text": "plt",
+          "score": 0.989
+        },
+        {
+          "text": "cmp",
+          "score": 0.988
+        },
+        {
+          "text": "na",
+          "score": 0.725
+        },
+        {
+          "text": "cl",
+          "score": 0.989
+        },
+        {
+          "text": "bun",
+          "score": 0.995
+        },
+        {
+          "text": "cr",
+          "score": 0.997
+        },
+        {
+          "text": "gluc",
+          "score": 0.993
+        },
+        {
+          "text": "sweat cl",
+          "score": 0.905
+        },
+        {
+          "text": "mmol",
+          "score": 0.919
+        },
+        {
+          "text": "sputum cx",
+          "score": 0.884
+        },
+        {
+          "text": "pft",
+          "score": 0.962
+        },
+        {
+          "text": "fev1",
+          "score": 0.749
+        },
+        {
+          "text": "fvc",
+          "score": 0.875
+        },
+        {
+          "text": "lfts",
+          "score": 0.987
+        }
+      ]
+    }
+  },
+  "step2": {
+    "problem": [
+      {
+        "text": "persistent cough",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0012735",
+        "hpo_name": "Cough",
+        "expanded_text": "persistent cough",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7292,
+        "matched": true
+      },
+      {
+        "text": "failure to gain weight",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0004325",
+        "hpo_name": "Decreased body weight",
+        "expanded_text": "failure to gain weight",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8388,
+        "matched": true
+      },
+      {
+        "text": "known cf",
+        "ner_score": 0.732,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "known cf",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "increased cough",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0012735",
+        "hpo_name": "Cough",
+        "expanded_text": "increased cough",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8219,
+        "matched": true
+      },
+      {
+        "text": "thick yellow - green sputum",
+        "ner_score": 0.994,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "thick yellow - green sputum",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "poor appetite",
+        "ner_score": 0.994,
+        "hpo_id": "HP:0004396",
+        "hpo_name": "Poor appetite",
+        "expanded_text": "poor appetite",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "hemoptysis",
+        "ner_score": 0.999,
+        "hpo_id": "HP:0002105",
+        "hpo_name": "Hemoptysis",
+        "expanded_text": "hemoptysis",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "fever",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0001945",
+        "hpo_name": "Fever",
+        "expanded_text": "fever",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "pseudomonas aeruginosa ( mucoid strain",
+        "ner_score": 0.953,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pseudomonas aeruginosa ( mucoid strain",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "mrsa neg",
+        "ner_score": 0.967,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "mrsa neg",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cf",
+        "ner_score": 0.97,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cf",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "meconium ileus",
+        "ner_score": 0.955,
+        "hpo_id": "HP:0004401",
+        "hpo_name": "Meconium ileus",
+        "expanded_text": "meconium ileus",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "pancreatic insufficiency",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0001738",
+        "hpo_name": "Exocrine pancreatic insufficiency",
+        "expanded_text": "pancreatic insufficiency",
+        "match_type": "related_synonym",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "recurrent pneumonia",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0006532",
+        "hpo_name": "Recurrent pneumonia",
+        "expanded_text": "recurrent pneumonia",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "adek",
+        "ner_score": 0.574,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "adek",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "rash",
+        "ner_score": 0.617,
+        "hpo_id": "HP:0000988",
+        "hpo_name": "Skin rash",
+        "expanded_text": "rash",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9114,
+        "matched": true
+      },
+      {
+        "text": "fev1 decline",
+        "ner_score": 0.872,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "fev1 decline",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "increased sputum",
+        "ner_score": 0.994,
+        "hpo_id": "HP:0002105",
+        "hpo_name": "Hemoptysis",
+        "expanded_text": "increased sputum",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7087,
+        "matched": true
+      },
+      {
+        "text": "weight loss",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0001824",
+        "hpo_name": "Weight loss",
+        "expanded_text": "weight loss",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      }
+    ],
+    "treatment": [
+      {
+        "text": "pancreatic enzyme replacement",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pancreatic enzyme replacement",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "fev1",
+        "ner_score": 0.442,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "forced expiratory volume in 1 second",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "surgical repair",
+        "ner_score": 0.981,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "surgical repair",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "creon",
+        "ner_score": 0.983,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "creon",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "inhaled tobramycin",
+        "ner_score": 0.989,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "inhaled tobramycin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "dornase alfa",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "dornase alfa",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "azithromycin",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "azithromycin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cftr modulator",
+        "ner_score": 0.971,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cftr modulator",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "elexacaftor",
+        "ner_score": 0.876,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "elexacaftor",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "tezacaftor",
+        "ner_score": 0.996,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "tezacaftor",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ivacaftor ( trikafta",
+        "ner_score": 0.977,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ivacaftor ( trikafta",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hypertonic saline nebs",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "hypertonic saline nebs",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "tobramycin cycle",
+        "ner_score": 0.969,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "tobramycin cycle",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "sputum cx",
+        "ner_score": 0.693,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "sputum cx",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "flu + covid vax update",
+        "ner_score": 0.866,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "flu + covid vax update",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "test": [
+      {
+        "text": "multivitamin",
+        "ner_score": 0.837,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "multivitamin",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cbc",
+        "ner_score": 0.932,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "complete blood count",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "wbc",
+        "ner_score": 0.992,
+        "hpo_id": "HP:0001974",
+        "hpo_name": "Increased total leukocyte count",
+        "expanded_text": "white blood cell count",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7508,
+        "matched": true
+      },
+      {
+        "text": "hgb",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0011903",
+        "hpo_name": "HbH hemoglobin",
+        "expanded_text": "hemoglobin",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.769,
+        "matched": true
+      },
+      {
+        "text": "plt",
+        "ner_score": 0.989,
+        "hpo_id": "HP:0001902",
+        "hpo_name": "Giant platelets",
+        "expanded_text": "platelets",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7969,
+        "matched": true
+      },
+      {
+        "text": "cmp",
+        "ner_score": 0.988,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "comprehensive metabolic panel",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "na",
+        "ner_score": 0.725,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "na",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cl",
+        "ner_score": 0.989,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cl",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bun",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0003138",
+        "hpo_name": "Increased blood urea nitrogen",
+        "expanded_text": "blood urea nitrogen",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7817,
+        "matched": true
+      },
+      {
+        "text": "cr",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "creatinine",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "gluc",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "gluc",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "sweat cl",
+        "ner_score": 0.905,
+        "hpo_id": "HP:0012236",
+        "hpo_name": "Elevated sweat chloride",
+        "expanded_text": "sweat cl",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7587,
+        "matched": true
+      },
+      {
+        "text": "mmol",
+        "ner_score": 0.919,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "mmol",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "sputum cx",
+        "ner_score": 0.884,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "sputum cx",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "pft",
+        "ner_score": 0.962,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pulmonary function test",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "fev1",
+        "ner_score": 0.749,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "forced expiratory volume in 1 second",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "fvc",
+        "ner_score": 0.875,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "forced vital capacity",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "lfts",
+        "ner_score": 0.987,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "lfts",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 52,
+      "matched": 17,
+      "unmatched": 35,
+      "match_rate": 32.7
+    }
+  }
+}

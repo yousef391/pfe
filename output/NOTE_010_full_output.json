@@ -1,0 +1,924 @@
+{
+  "note_id": "NOTE_010",
+  "step1": {
+    "clean_text": "Patient: Baby Boy [PATIENT] [DATE] MRN: [ID] Sex: M   Age: 5 days\nDate: [DATE] Attending: Dr. Yuki Tanaka, Neonatology / Immunology\n\nCC: abnormal newborn screen\n\nHPI: 5 day old male born at [AGE] wks via NSVD to [AGE] G2P2 mother.\n     Birth weight 3.2kg, APGARs [DATE] Newborn screen flagged for TREC\n     absent (T-cell receptor excision circles = 0). Parents are first\n     cousins (consanguineous). Older sibling (sister, [AGE] is healthy.\n\n     Infant currently feeding well, no respiratory distress, no rash,\n     no diarrhea. Afebrile.\n\nPE: well-appearing neonate, no dysmorphic features.\n    HEENT: no thrush. Heart: RRR, no murmur. Lungs: CTA bilat.\n    Skin: no rash, no lesions. Umbilicus clean.\n\nCXR: ABSENT thymic shadow - highly suspicious for T-cell deficiency\n\nLabs:\n  CBC w/ diff: WBC 4.2, ALC 180/mcL (CRITICALLY LOW - normal >2500)\n    Lymphocyte subsets:\n      CD3+ T cells: 12/mcL (normal >2500)\n      CD4+: 8/mcL\n      CD8+: 4/mcL\n      CD19+ B cells: 890/mcL (normal)\n      CD16/56+ NK cells: 340/mcL (normal)\n  IgG: 680 (maternal), IgA: <5, IgM: <5\n\n  Flow cytometry: T-B+NK+ phenotype\n\nA/P: Severe Combined Immunodeficiency (SCID) - T-B+NK+ phenotype\n     Most likely X-linked (IL2RG) vs JAK3 deficiency given phenotype\n\n  1. STRICT protective isolation - positive pressure room\n  2. IVIG 400mg/kg loading dose, then q3-4wks\n  3. PCP prophylaxis: TMP-SMX 5mg/kg/day divided BID\n  4. CMV-negative, irradiated, leukocyte-reduced blood products ONLY\n  5. NO live vaccines (BCG, rotavirus) - notify family\n  6. Genetic testing: IL2RG gene sequencing STAT, JAK3 if negative\n  7. HLA typing: patient + parents + sibling for potential HSCT donor\n  8. Urgent referral to transplant center - Dr. Buckley at Duke\n  9. Social work: family support, discuss prognosis and HSCT timeline\n  10. Mother to pump/provide breast milk (beneficial IgA)",
+    "phi_map": {
+      "PATIENT": "Al-Rashid\nDOB:",
+      "DATE": [
+        "04/10/2026",
+        "04/15/2026\nNICU",
+        "8/9."
+      ],
+      "ID": "1100483",
+      "AGE": [
+        "39+2",
+        "28yo",
+        "3yo)"
+      ]
+    },
+    "entities": {
+      "problem": [
+        {
+          "text": "abnormal",
+          "score": 0.951
+        },
+        {
+          "text": "screen",
+          "score": 0.948
+        },
+        {
+          "text": "trec",
+          "score": 0.98
+        },
+        {
+          "text": "cell",
+          "score": 0.895
+        },
+        {
+          "text": "respiratory distress",
+          "score": 0.996
+        },
+        {
+          "text": "rash",
+          "score": 0.995
+        },
+        {
+          "text": "diarrhea",
+          "score": 0.996
+        },
+        {
+          "text": "afebrile",
+          "score": 0.993
+        },
+        {
+          "text": "dysmorphic features",
+          "score": 0.998
+        },
+        {
+          "text": "thrush",
+          "score": 0.997
+        },
+        {
+          "text": "murmur",
+          "score": 0.996
+        },
+        {
+          "text": "lesions",
+          "score": 0.997
+        },
+        {
+          "text": "thymic shadow",
+          "score": 0.722
+        },
+        {
+          "text": "t - cell deficiency",
+          "score": 0.997
+        },
+        {
+          "text": "nk",
+          "score": 0.664
+        },
+        {
+          "text": "severe combined immunodeficiency (",
+          "score": 0.867
+        },
+        {
+          "text": "jak3 deficiency",
+          "score": 0.993
+        },
+        {
+          "text": "irradiated",
+          "score": 0.966
+        }
+      ],
+      "test": [
+        {
+          "text": "nsvd",
+          "score": 0.518
+        },
+        {
+          "text": "birth weight",
+          "score": 0.833
+        },
+        {
+          "text": "screen",
+          "score": 0.595
+        },
+        {
+          "text": "t -",
+          "score": 0.835
+        },
+        {
+          "text": "receptor excision circles",
+          "score": 0.961
+        },
+        {
+          "text": "cta bilat",
+          "score": 0.642
+        },
+        {
+          "text": "umbilicus",
+          "score": 0.674
+        },
+        {
+          "text": "cxr",
+          "score": 0.986
+        },
+        {
+          "text": "labs",
+          "score": 0.735
+        },
+        {
+          "text": "cbc w",
+          "score": 0.717
+        },
+        {
+          "text": "diff",
+          "score": 0.884
+        },
+        {
+          "text": "wbc",
+          "score": 0.99
+        },
+        {
+          "text": "alc",
+          "score": 0.995
+        },
+        {
+          "text": "mcl",
+          "score": 0.799
+        },
+        {
+          "text": "lymphocyte subsets",
+          "score": 0.905
+        },
+        {
+          "text": "cd3 +",
+          "score": 0.746
+        },
+        {
+          "text": "t cells",
+          "score": 0.804
+        },
+        {
+          "text": "cd4 +",
+          "score": 0.942
+        },
+        {
+          "text": "cd8 +",
+          "score": 0.831
+        },
+        {
+          "text": "cd19 +",
+          "score": 0.775
+        },
+        {
+          "text": "b cells",
+          "score": 0.811
+        },
+        {
+          "text": "cd16",
+          "score": 0.936
+        },
+        {
+          "text": "nk cells",
+          "score": 0.952
+        },
+        {
+          "text": "igg",
+          "score": 0.992
+        },
+        {
+          "text": "iga",
+          "score": 0.982
+        },
+        {
+          "text": "igm",
+          "score": 0.964
+        },
+        {
+          "text": "flow cytometry",
+          "score": 0.976
+        },
+        {
+          "text": "phenotype",
+          "score": 0.493
+        },
+        {
+          "text": "cmv",
+          "score": 0.993
+        },
+        {
+          "text": "leukocyte",
+          "score": 0.929
+        },
+        {
+          "text": "genetic testing",
+          "score": 0.955
+        },
+        {
+          "text": "il2rg gene sequencing",
+          "score": 0.983
+        },
+        {
+          "text": "jak3",
+          "score": 0.965
+        },
+        {
+          "text": "hla typing",
+          "score": 0.854
+        }
+      ],
+      "treatment": [
+        {
+          "text": "strict protective isolation",
+          "score": 0.741
+        },
+        {
+          "text": "ivig",
+          "score": 0.999
+        },
+        {
+          "text": "pcp prophylaxis",
+          "score": 0.732
+        },
+        {
+          "text": "tmp",
+          "score": 0.684
+        },
+        {
+          "text": "smx",
+          "score": 0.827
+        },
+        {
+          "text": "blood products",
+          "score": 0.689
+        },
+        {
+          "text": "live vaccines",
+          "score": 0.986
+        },
+        {
+          "text": "bcg",
+          "score": 0.928
+        },
+        {
+          "text": "rotavirus",
+          "score": 0.878
+        },
+        {
+          "text": "breast milk",
+          "score": 0.904
+        },
+        {
+          "text": "beneficial iga",
+          "score": 0.631
+        }
+      ]
+    }
+  },
+  "step2": {
+    "problem": [
+      {
+        "text": "abnormal",
+        "ner_score": 0.951,
+        "hpo_id": "HP:0000118",
+        "hpo_name": "Phenotypic abnormality",
+        "expanded_text": "abnormal",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7751,
+        "matched": true
+      },
+      {
+        "text": "screen",
+        "ner_score": 0.948,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "screen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "trec",
+        "ner_score": 0.98,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "trec",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cell",
+        "ner_score": 0.895,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cell",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "respiratory distress",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0002098",
+        "hpo_name": "Respiratory distress",
+        "expanded_text": "respiratory distress",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "rash",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0000988",
+        "hpo_name": "Skin rash",
+        "expanded_text": "rash",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9114,
+        "matched": true
+      },
+      {
+        "text": "diarrhea",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0002014",
+        "hpo_name": "Diarrhea",
+        "expanded_text": "diarrhea",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "afebrile",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "afebrile",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "dysmorphic features",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0001999",
+        "hpo_name": "Abnormal facial shape",
+        "expanded_text": "dysmorphic features",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8398,
+        "matched": true
+      },
+      {
+        "text": "thrush",
+        "ner_score": 0.997,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "thrush",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "murmur",
+        "ner_score": 0.996,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "murmur",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "lesions",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0011355",
+        "hpo_name": "Localized skin lesion",
+        "expanded_text": "lesions",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7361,
+        "matched": true
+      },
+      {
+        "text": "thymic shadow",
+        "ner_score": 0.722,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "thymic shadow",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "t - cell deficiency",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0005403",
+        "hpo_name": "Decreased total T cell count",
+        "expanded_text": "t - cell deficiency",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.8603,
+        "matched": true
+      },
+      {
+        "text": "nk",
+        "ner_score": 0.664,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "nk",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "severe combined immunodeficiency (",
+        "ner_score": 0.867,
+        "hpo_id": "HP:0004430",
+        "hpo_name": "Severe combined immunodeficiency",
+        "expanded_text": "severe combined immunodeficiency (",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.9908,
+        "matched": true
+      },
+      {
+        "text": "jak3 deficiency",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "jak3 deficiency",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "irradiated",
+        "ner_score": 0.966,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "irradiated",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "test": [
+      {
+        "text": "nsvd",
+        "ner_score": 0.518,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "normal spontaneous vaginal delivery",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "birth weight",
+        "ner_score": 0.833,
+        "hpo_id": "HP:0001518",
+        "hpo_name": "Small for gestational age",
+        "expanded_text": "birth weight",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7113,
+        "matched": true
+      },
+      {
+        "text": "screen",
+        "ner_score": 0.595,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "screen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "t -",
+        "ner_score": 0.835,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "t -",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "receptor excision circles",
+        "ner_score": 0.961,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "receptor excision circles",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cta bilat",
+        "ner_score": 0.642,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cta bilat",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "umbilicus",
+        "ner_score": 0.674,
+        "hpo_id": "HP:0001544",
+        "hpo_name": "Prominent umbilicus",
+        "expanded_text": "umbilicus",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7044,
+        "matched": true
+      },
+      {
+        "text": "cxr",
+        "ner_score": 0.986,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cxr",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "labs",
+        "ner_score": 0.735,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "labs",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cbc w",
+        "ner_score": 0.717,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cbc w",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "diff",
+        "ner_score": 0.884,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "diff",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "wbc",
+        "ner_score": 0.99,
+        "hpo_id": "HP:0001974",
+        "hpo_name": "Increased total leukocyte count",
+        "expanded_text": "white blood cell count",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7508,
+        "matched": true
+      },
+      {
+        "text": "alc",
+        "ner_score": 0.995,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "alc",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "mcl",
+        "ner_score": 0.799,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "mcl",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "lymphocyte subsets",
+        "ner_score": 0.905,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "lymphocyte subsets",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cd3 +",
+        "ner_score": 0.746,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cd3 +",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "t cells",
+        "ner_score": 0.804,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "t cells",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cd4 +",
+        "ner_score": 0.942,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cd4 +",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cd8 +",
+        "ner_score": 0.831,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cd8 +",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cd19 +",
+        "ner_score": 0.775,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cd19 +",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "b cells",
+        "ner_score": 0.811,
+        "hpo_id": "HP:0005404",
+        "hpo_name": "Increased total B cell count",
+        "expanded_text": "b cells",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7193,
+        "matched": true
+      },
+      {
+        "text": "cd16",
+        "ner_score": 0.936,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cd16",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "nk cells",
+        "ner_score": 0.952,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "nk cells",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "igg",
+        "ner_score": 0.992,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "igg",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "iga",
+        "ner_score": 0.982,
+        "hpo_id": "HP:0003261",
+        "hpo_name": "Increased circulating IgA concentration",
+        "expanded_text": "iga",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7649,
+        "matched": true
+      },
+      {
+        "text": "igm",
+        "ner_score": 0.964,
+        "hpo_id": "HP:0003496",
+        "hpo_name": "Increased circulating IgM level",
+        "expanded_text": "igm",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7498,
+        "matched": true
+      },
+      {
+        "text": "flow cytometry",
+        "ner_score": 0.976,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "flow cytometry",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "phenotype",
+        "ner_score": 0.493,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "phenotype",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cmv",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cmv",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "leukocyte",
+        "ner_score": 0.929,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "leukocyte",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "genetic testing",
+        "ner_score": 0.955,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "genetic testing",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "il2rg gene sequencing",
+        "ner_score": 0.983,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "il2rg gene sequencing",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "jak3",
+        "ner_score": 0.965,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "jak3",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hla typing",
+        "ner_score": 0.854,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "hla typing",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "treatment": [
+      {
+        "text": "strict protective isolation",
+        "ner_score": 0.741,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "strict protective isolation",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ivig",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ivig",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "pcp prophylaxis",
+        "ner_score": 0.732,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pcp prophylaxis",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "tmp",
+        "ner_score": 0.684,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "tmp",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "smx",
+        "ner_score": 0.827,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "smx",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "blood products",
+        "ner_score": 0.689,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "blood products",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "live vaccines",
+        "ner_score": 0.986,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "live vaccines",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bcg",
+        "ner_score": 0.928,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "bcg",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "rotavirus",
+        "ner_score": 0.878,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "rotavirus",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "breast milk",
+        "ner_score": 0.904,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "breast milk",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "beneficial iga",
+        "ner_score": 0.631,
+        "hpo_id": "HP:0003261",
+        "hpo_name": "Increased circulating IgA concentration",
+        "expanded_text": "beneficial iga",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7029,
+        "matched": true
+      }
+    ],
+    "stats": {
+      "total": 63,
+      "matched": 15,
+      "unmatched": 48,
+      "match_rate": 23.8
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "id": "phenopacket-NOTE_006-1d0da6a6",
+  "subject": {
+    "id": "NOTE_006"
+  },
+  "phenotypicFeatures": [
+    {
+      "type": {
+        "id": "HP:0002321",
+        "label": "Vertigo"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'dizziness' (score=0.997) | Match: related_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001289",
+        "label": "Confusion"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'confusion' (score=0.992) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0002315",
+        "label": "Headache"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'headaches' (score=0.999) | Match: exact_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000504",
+        "label": "Abnormality of vision"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'visual changes' (score=0.997) | Match: sapbert_similarity (conf=0.7667)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012051",
+        "label": "Reactive hypoglycemia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'critically low - symptomatic hypoglycemia' (score=0.887) | Match: sapbert_similarity (conf=0.7732)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001278",
+        "label": "Orthostatic hypotension"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'orthostatic hypotension' (score=0.78) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0000822",
+        "label": "Hypertension"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'documented hypertension' (score=0.986) | Match: sapbert_similarity (conf=0.7092)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001943",
+        "label": "Hypoglycemia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'hypoglycemia' (score=0.999) | Match: exact_label (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0003074",
+        "label": "Hyperglycemia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'chronic hyperglycemia' (score=0.999) | Match: sapbert_similarity (conf=0.7211)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0001988",
+        "label": "Recurrent hypoglycemia"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'hypoglycemic episodes' (score=0.999) | Match: exact_synonym (conf=1.0)"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "id": "HP:0012332",
+        "label": "Abnormal autonomic nervous system physiology"
+      },
+      "excluded": false,
+      "evidence": [
+        {
+          "evidenceCode": {
+            "id": "ECO:0000033",
+            "label": "author statement supported by traceable reference"
+          },
+          "reference": {
+            "id": "NOTE_006",
+            "description": "NER: 'autonomic neuropathy' (score=0.999) | Match: sapbert_similarity (conf=0.8535)"
+          }
+        }
+      ]
+    }
+  ],
+  "metaData": {
+    "created": "2026-05-05T08:34:41.095604",
+    "createdBy": "clinical-preanalysis-pipeline-v1.0",
+    "submittedBy": "ESI-SBA-PFE-2025",
+    "resources": [
+      {
+        "id": "hp",
+        "name": "Human Phenotype Ontology",
+        "url": "http://purl.obolibrary.org/obo/hp.owl",
+        "version": "2024-04-26",
+        "namespacePrefix": "HP",
+        "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
+      }
+    ],
+    "phenopacketSchemaVersion": "2.0"
+  },
+  "_pipelineStats": {
+    "total": 29,
+    "matched": 13,
+    "unmatched": 16,
+    "match_rate": 44.8
+  }
+}

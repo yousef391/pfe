@@ -1,0 +1,824 @@
+{
+  "note_id": "NOTE_004",
+  "step1": {
+    "clean_text": "Pt: [PATIENT] [DATE] MRN: [ID] Sex: M\nVisit: [DATE] - ED presentation\nProvider: Dr. Priya Sharma, Pediatric Hematology (on-call)\n\nCC: bilateral hand swelling and pain x 12 hrs\n\nHPI: [AGE] AA male brought to ED by mother for acute onset bilateral hand\n     swelling and severe pain (dactylitis). Pt inconsolable, refusing to\n     use hands. 4th pain crisis in past 12 months. Temp 100.4F at home.\n     Last crisis 6 wks ago - managed as outpatient w/ oral morphine.\n     No URI sx, no cough, no abd pain. On folic acid only - parents\n     declined hydroxyurea previously.\n\n     Both parents confirmed sickle cell trait (HbAS).\n\nPMH: SCD (HbSS) - dx newborn screen, dactylitis x3, 1 splenic sequestration\n     (age [AGE] received Prevnar + Menactra, on penicillin prophylaxis until\n     stopped by parents 4mo ago\nMeds: folic acid 1mg daily (poor compliance per mom)\nAllergies: NKDA\n\nVitals: T 101.2F, HR 142, RR 28, BP 88/52, SpO2 95% RA\n\nLabs:\n  CBC: WBC 18.4, Hgb 6.8 (baseline 7.5), Hct 20.1, Plt 425, Retic 12.4%\n  CMP: BUN 8, Cr 0.3, LDH 892 (H), total bili 4.2 (H), AST 48\n  Blood cx: x2 sent\n  Type & screen: done\n\nPeripheral smear: sickle cells, target cells, Howell-Jolly bodies\n\nA/P: SCD (HbSS) w/ VOC + dactylitis + fever - concern for sepsis\n  1. IV NS bolus 20ml/kg then D5 1/2NS at 1.5x maintenance\n  2. IV morphine 0.1mg/kg q3h PRN, start ketorolac 0.5mg/kg q6h\n  3. Ceftriaxone 75mg/kg IV (max 2g) empiric - pending cultures\n  4. Transfuse pRBC 10ml/kg - Hgb below baseline w/ acute symptoms\n  5. Restart penicillin V prophylaxis - counsel parents re: infection risk\n  6. Strongly recommend hydroxyurea initiation - meeting w/ parents tomorrow\n  7. Admit to pediatric floor, heme attending to assume care AM",
+    "phi_map": {
+      "PATIENT": "ElijahThompson\nDOB:",
+      "DATE": [
+        "06/01/2023",
+        "04/12/2026"
+      ],
+      "ID": "8891204",
+      "AGE": [
+        "3yo",
+        "18mo),"
+      ]
+    },
+    "entities": {
+      "problem": [
+        {
+          "text": "bilateral hand swelling",
+          "score": 0.998
+        },
+        {
+          "text": "pain",
+          "score": 0.931
+        },
+        {
+          "text": "acute onset bilateral hand swelling",
+          "score": 0.998
+        },
+        {
+          "text": "severe pain",
+          "score": 0.998
+        },
+        {
+          "text": "dactylitis",
+          "score": 0.8
+        },
+        {
+          "text": "pain crisis",
+          "score": 0.794
+        },
+        {
+          "text": "uri sx",
+          "score": 0.986
+        },
+        {
+          "text": "cough",
+          "score": 0.997
+        },
+        {
+          "text": "abd pain",
+          "score": 0.981
+        },
+        {
+          "text": "sickle cell trait",
+          "score": 0.995
+        },
+        {
+          "text": "1 splenic sequestration",
+          "score": 0.657
+        },
+        {
+          "text": "voc",
+          "score": 0.972
+        },
+        {
+          "text": "fever",
+          "score": 0.996
+        },
+        {
+          "text": "sepsis",
+          "score": 0.996
+        },
+        {
+          "text": "acute symptoms",
+          "score": 0.998
+        },
+        {
+          "text": "infection risk",
+          "score": 0.988
+        }
+      ],
+      "test": [
+        {
+          "text": "temp",
+          "score": 0.818
+        },
+        {
+          "text": "hbss",
+          "score": 0.514
+        },
+        {
+          "text": "newborn screen",
+          "score": 0.839
+        },
+        {
+          "text": "nkda vitals",
+          "score": 0.969
+        },
+        {
+          "text": "hr",
+          "score": 0.995
+        },
+        {
+          "text": "rr",
+          "score": 0.993
+        },
+        {
+          "text": "bp",
+          "score": 0.994
+        },
+        {
+          "text": "spo2",
+          "score": 0.815
+        },
+        {
+          "text": "labs",
+          "score": 0.684
+        },
+        {
+          "text": "cbc",
+          "score": 0.99
+        },
+        {
+          "text": "wbc",
+          "score": 0.993
+        },
+        {
+          "text": "hgb",
+          "score": 0.998
+        },
+        {
+          "text": "baseline",
+          "score": 0.607
+        },
+        {
+          "text": "hct",
+          "score": 0.998
+        },
+        {
+          "text": "plt",
+          "score": 0.997
+        },
+        {
+          "text": "retic",
+          "score": 0.998
+        },
+        {
+          "text": "cmp",
+          "score": 0.639
+        },
+        {
+          "text": "bun",
+          "score": 0.979
+        },
+        {
+          "text": "cr",
+          "score": 0.998
+        },
+        {
+          "text": "ldh",
+          "score": 0.995
+        },
+        {
+          "text": "total bili",
+          "score": 0.986
+        },
+        {
+          "text": "ast",
+          "score": 0.985
+        },
+        {
+          "text": "blood cx",
+          "score": 0.914
+        },
+        {
+          "text": "peripheral smear",
+          "score": 0.984
+        },
+        {
+          "text": "target cells",
+          "score": 0.555
+        },
+        {
+          "text": "empiric",
+          "score": 0.452
+        },
+        {
+          "text": "cultures",
+          "score": 0.532
+        }
+      ],
+      "treatment": [
+        {
+          "text": "oral morphine",
+          "score": 0.99
+        },
+        {
+          "text": "folic acid",
+          "score": 0.984
+        },
+        {
+          "text": "hydroxyurea",
+          "score": 0.987
+        },
+        {
+          "text": "prevnar",
+          "score": 0.975
+        },
+        {
+          "text": "menactra",
+          "score": 0.973
+        },
+        {
+          "text": "penicillin prophylaxis",
+          "score": 0.998
+        },
+        {
+          "text": "iv",
+          "score": 0.664
+        },
+        {
+          "text": "ns bolus",
+          "score": 0.75
+        },
+        {
+          "text": "iv morphine",
+          "score": 0.998
+        },
+        {
+          "text": "ketorolac",
+          "score": 0.999
+        },
+        {
+          "text": "ceftriaxone",
+          "score": 0.999
+        },
+        {
+          "text": "transfuse prbc",
+          "score": 0.778
+        },
+        {
+          "text": "penicillin v prophylaxis",
+          "score": 0.976
+        }
+      ]
+    }
+  },
+  "step2": {
+    "problem": [
+      {
+        "text": "bilateral hand swelling",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "bilateral hand swelling",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "pain",
+        "ner_score": 0.931,
+        "hpo_id": "HP:0012531",
+        "hpo_name": "Pain",
+        "expanded_text": "pain",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "acute onset bilateral hand swelling",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "acute onset bilateral hand swelling",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "severe pain",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0012531",
+        "hpo_name": "Pain",
+        "expanded_text": "severe pain",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7797,
+        "matched": true
+      },
+      {
+        "text": "dactylitis",
+        "ner_score": 0.8,
+        "hpo_id": "HP:0000620",
+        "hpo_name": "Dacryocystitis",
+        "expanded_text": "dactylitis",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7605,
+        "matched": true
+      },
+      {
+        "text": "pain crisis",
+        "ner_score": 0.794,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "pain crisis",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "uri sx",
+        "ner_score": 0.986,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "uri sx",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cough",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0012735",
+        "hpo_name": "Cough",
+        "expanded_text": "cough",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "abd pain",
+        "ner_score": 0.981,
+        "hpo_id": "HP:0011848",
+        "hpo_name": "Abdominal colic",
+        "expanded_text": "abd pain",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7233,
+        "matched": true
+      },
+      {
+        "text": "sickle cell trait",
+        "ner_score": 0.995,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "sickle cell trait",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "1 splenic sequestration",
+        "ner_score": 0.657,
+        "hpo_id": "HP:0010452",
+        "hpo_name": "Ectopia of the spleen",
+        "expanded_text": "1 splenic sequestration",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.718,
+        "matched": true
+      },
+      {
+        "text": "voc",
+        "ner_score": 0.972,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "voc",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "fever",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0001945",
+        "hpo_name": "Fever",
+        "expanded_text": "fever",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "sepsis",
+        "ner_score": 0.996,
+        "hpo_id": "HP:0100806",
+        "hpo_name": "Sepsis",
+        "expanded_text": "sepsis",
+        "match_type": "exact_label",
+        "confidence": 1.0,
+        "matched": true
+      },
+      {
+        "text": "acute symptoms",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0011009",
+        "hpo_name": "Acute",
+        "expanded_text": "acute symptoms",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.876,
+        "matched": true
+      },
+      {
+        "text": "infection risk",
+        "ner_score": 0.988,
+        "hpo_id": "HP:0002719",
+        "hpo_name": "Recurrent infections",
+        "expanded_text": "infection risk",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7136,
+        "matched": true
+      }
+    ],
+    "test": [
+      {
+        "text": "temp",
+        "ner_score": 0.818,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "temp",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hbss",
+        "ner_score": 0.514,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "sickle cell disease homozygous",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "newborn screen",
+        "ner_score": 0.839,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "newborn screen",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "nkda vitals",
+        "ner_score": 0.969,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "nkda vitals",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hr",
+        "ner_score": 0.995,
+        "hpo_id": "HP:0001649",
+        "hpo_name": "Tachycardia",
+        "expanded_text": "heart rate",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7373,
+        "matched": true
+      },
+      {
+        "text": "rr",
+        "ner_score": 0.993,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "rr",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bp",
+        "ner_score": 0.994,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "blood pressure",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "spo2",
+        "ner_score": 0.815,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "oxygen saturation",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "labs",
+        "ner_score": 0.684,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "labs",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cbc",
+        "ner_score": 0.99,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "complete blood count",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "wbc",
+        "ner_score": 0.993,
+        "hpo_id": "HP:0001974",
+        "hpo_name": "Increased total leukocyte count",
+        "expanded_text": "white blood cell count",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7508,
+        "matched": true
+      },
+      {
+        "text": "hgb",
+        "ner_score": 0.998,
+        "hpo_id": "HP:0011903",
+        "hpo_name": "HbH hemoglobin",
+        "expanded_text": "hemoglobin",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.769,
+        "matched": true
+      },
+      {
+        "text": "baseline",
+        "ner_score": 0.607,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "baseline",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hct",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "hematocrit",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "plt",
+        "ner_score": 0.997,
+        "hpo_id": "HP:0001902",
+        "hpo_name": "Giant platelets",
+        "expanded_text": "platelets",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7969,
+        "matched": true
+      },
+      {
+        "text": "retic",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "retic",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cmp",
+        "ner_score": 0.639,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "comprehensive metabolic panel",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "bun",
+        "ner_score": 0.979,
+        "hpo_id": "HP:0003138",
+        "hpo_name": "Increased blood urea nitrogen",
+        "expanded_text": "blood urea nitrogen",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7817,
+        "matched": true
+      },
+      {
+        "text": "cr",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "creatinine",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ldh",
+        "ner_score": 0.995,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "lactate dehydrogenase",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "total bili",
+        "ner_score": 0.986,
+        "hpo_id": "HP:0003573",
+        "hpo_name": "Increased total bilirubin",
+        "expanded_text": "total bili",
+        "match_type": "sapbert_similarity",
+        "confidence": 0.7266,
+        "matched": true
+      },
+      {
+        "text": "ast",
+        "ner_score": 0.985,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "aspartate aminotransferase",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "blood cx",
+        "ner_score": 0.914,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "blood cx",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "peripheral smear",
+        "ner_score": 0.984,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "peripheral smear",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "target cells",
+        "ner_score": 0.555,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "target cells",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "empiric",
+        "ner_score": 0.452,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "empiric",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "cultures",
+        "ner_score": 0.532,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "cultures",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "treatment": [
+      {
+        "text": "oral morphine",
+        "ner_score": 0.99,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "oral morphine",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "folic acid",
+        "ner_score": 0.984,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "folic acid",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "hydroxyurea",
+        "ner_score": 0.987,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "hydroxyurea",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "prevnar",
+        "ner_score": 0.975,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "prevnar",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "menactra",
+        "ner_score": 0.973,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "menactra",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "penicillin prophylaxis",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "penicillin prophylaxis",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "iv",
+        "ner_score": 0.664,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "intravenous",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ns bolus",
+        "ner_score": 0.75,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ns bolus",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "iv morphine",
+        "ner_score": 0.998,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "iv morphine",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ketorolac",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ketorolac",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "ceftriaxone",
+        "ner_score": 0.999,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "ceftriaxone",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "transfuse prbc",
+        "ner_score": 0.778,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "transfuse prbc",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      },
+      {
+        "text": "penicillin v prophylaxis",
+        "ner_score": 0.976,
+        "hpo_id": null,
+        "hpo_name": null,
+        "expanded_text": "penicillin v prophylaxis",
+        "match_type": "no_match",
+        "confidence": 0.0,
+        "matched": false
+      }
+    ],
+    "stats": {
+      "total": 56,
+      "matched": 16,
+      "unmatched": 40,
+      "match_rate": 28.6
+    }
+  }
+}
